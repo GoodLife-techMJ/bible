@@ -25,7 +25,7 @@ export const SECTIONS = [
     { id: 'esther', name: '以斯帖記', chapters: 10, open: true, saveKey: 'esther-journey' },
   ] },
   { testament: '舊約', name: '詩歌智慧書', books: [
-    { id: 'job', name: '約伯記', chapters: 42 },
+    { id: 'job', name: '約伯記', chapters: 42, open: true, saveKey: 'job-journey' },
     { id: 'psalms', name: '詩篇', chapters: 150 },
     { id: 'proverbs', name: '箴言', chapters: 31 },
     { id: 'ecclesiastes', name: '傳道書', chapters: 12 },
