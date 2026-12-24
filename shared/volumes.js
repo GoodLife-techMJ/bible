@@ -1,7 +1,7 @@
 // 上一卷、下一卷和目錄的入口。每一卷都放同一份（原稿在 bible 倉庫的 shared/volumes.js）
 // 有哪些卷由目錄的 books.js 決定，新的一卷做好後不用回來改前面幾卷。讀不到目錄時用 READY 這份清單。
 const SITE = 'https://goodlife-techmj.github.io/', CATALOGUE = SITE + 'bible/';
-const READY = [['genesis', '創世記'], ['exodus', '出埃及記'], ['leviticus', '利未記'], ['numbers', '民數記'], ['deuteronomy', '申命記'], ['joshua', '約書亞記'], ['judges', '士師記'], ['ruth', '路得記'], ['1-samuel', '撒母耳記上'], ['2-samuel', '撒母耳記下'], ['1-kings', '列王紀上'], ['2-kings', '列王紀下'], ['1-chronicles', '歷代志上'], ['2-chronicles', '歷代志下'], ['ezra', '以斯拉記']].map(([id, name]) => ({ id, name }));
+const READY = [['genesis', '創世記'], ['exodus', '出埃及記'], ['leviticus', '利未記'], ['numbers', '民數記'], ['deuteronomy', '申命記'], ['joshua', '約書亞記'], ['judges', '士師記'], ['ruth', '路得記'], ['1-samuel', '撒母耳記上'], ['2-samuel', '撒母耳記下'], ['1-kings', '列王紀上'], ['2-kings', '列王紀下'], ['1-chronicles', '歷代志上'], ['2-chronicles', '歷代志下'], ['ezra', '以斯拉記'], ['nehemiah', '尼希米記']].map(([id, name]) => ({ id, name }));
 const STYLE = `@font-face{font-family:VolumeNames;src:url(fonts/volumes.woff2) format('woff2');font-display:swap}
 .volume{font-family:Cubic,VolumeNames,"PingFang TC","Microsoft JhengHei",sans-serif;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;cursor:pointer}.volume:focus-visible{outline:3px solid #fff;outline-offset:3px}
 #home #volumes{flex-basis:100%;display:flex;flex-wrap:nowrap;gap:10px;justify-content:inherit}#home .volume{white-space:nowrap;font-size:16px;line-height:1.6;padding:6px 14px;color:var(--tx);background:rgba(4,8,20,.5);border:2px solid var(--ln,rgba(255,214,110,.5))}#home .volume:hover{border-color:var(--go)}
