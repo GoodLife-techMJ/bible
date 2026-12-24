@@ -16,7 +16,7 @@ export const SECTIONS = [
     { id: 'ruth', name: '路得記', chapters: 4, open: true, saveKey: 'ruth-journey' },
     { id: '1-samuel', name: '撒母耳記上', chapters: 31, open: true, saveKey: '1-samuel-journey' },
     { id: '2-samuel', name: '撒母耳記下', chapters: 24, open: true, saveKey: '2-samuel-journey' },
-    { id: '1-kings', name: '列王紀上', chapters: 22 },
+    { id: '1-kings', name: '列王紀上', chapters: 22, open: true, saveKey: '1-kings-journey' },
     { id: '2-kings', name: '列王紀下', chapters: 25 },
     { id: '1-chronicles', name: '歷代志上', chapters: 29 },
     { id: '2-chronicles', name: '歷代志下', chapters: 36 },
