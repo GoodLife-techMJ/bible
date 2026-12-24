@@ -19,7 +19,7 @@ export const SECTIONS = [
     { id: '1-kings', name: '列王紀上', chapters: 22, open: true, saveKey: '1-kings-journey' },
     { id: '2-kings', name: '列王紀下', chapters: 25, open: true, saveKey: '2-kings-journey' },
     { id: '1-chronicles', name: '歷代志上', chapters: 29, open: true, saveKey: '1-chronicles-journey' },
-    { id: '2-chronicles', name: '歷代志下', chapters: 36 },
+    { id: '2-chronicles', name: '歷代志下', chapters: 36, open: true, saveKey: '2-chronicles-journey' },
     { id: 'ezra', name: '以斯拉記', chapters: 10 },
     { id: 'nehemiah', name: '尼希米記', chapters: 13 },
     { id: 'esther', name: '以斯帖記', chapters: 10 },
