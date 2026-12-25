@@ -28,7 +28,7 @@ export const SECTIONS = [
     { id: 'job', name: '約伯記', chapters: 42, open: true, saveKey: 'job-journey' },
     { id: 'psalms', name: '詩篇', chapters: 150, unit: '篇', open: true, saveKey: 'psalms-journey' },
     { id: 'proverbs', name: '箴言', chapters: 31, open: true, saveKey: 'proverbs-journey' },
-    { id: 'ecclesiastes', name: '傳道書', chapters: 12 },
+    { id: 'ecclesiastes', name: '傳道書', chapters: 12, open: true, saveKey: 'ecclesiastes-journey' },
     { id: 'song-of-songs', name: '雅歌', chapters: 8 },
   ] },
   { testament: '舊約', name: '大先知書', books: [
