@@ -13,9 +13,9 @@ const lookOf = book => ({ ramp: book.open ? PARCHMENT : IN_SHADE, ribbon: book.o
 
 // ── 讀書：每一卷遊戲把進度存在同一個網站的瀏覽器裡，目錄直接讀 ──
 const stored = key => { try { return JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch { return {}; } };
-function journeyOf({ saveKey, chapters }) {
+function journeyOf({ saveKey, chapters, unit = '章' }) {
   const { at, read = {} } = saveKey ? stored(saveKey) : {}, walked = Object.keys(read).filter(chapter => read[chapter]?.length).length;
-  return { walked, share: walked / chapters, text: at?.[0] ? `上次走到第 ${at[0]} 章` : walked >= chapters ? '走完了' : walked ? `走過 ${walked} 章` : '' };
+  return { walked, share: walked / chapters, text: at?.[0] ? `上次走到第 ${at[0]} ${unit}` : walked >= chapters ? '走完了' : walked ? `走過 ${walked} ${unit}` : '' };
 }
 
 // ── 兩扇門 ──
@@ -60,7 +60,7 @@ function buildCabinet(testament) {
 let chosen;
 function select(book, { remember = true } = {}) {
   chosen = book; document.querySelectorAll('.scroll').forEach(button => button.setAttribute('aria-pressed', button.dataset.id === book.id)); const cover = $('cover'), enter = $('enter');
-  $('name').textContent = book.name; $('chapters').textContent = `${book.chapters} 章`; $('progress').textContent = journeyOf(book).text; cover.classList.remove('ready'); $('rolled').hidden = !!book.open; $('rolledName').textContent = book.name;
+  $('name').textContent = book.name; $('chapters').textContent = `${book.chapters} ${book.unit ?? '章'}`; $('progress').textContent = journeyOf(book).text; cover.classList.remove('ready'); $('rolled').hidden = !!book.open; $('rolledName').textContent = book.name;
   if (book.open) { enter.href = SITE + book.id + '/'; enter.textContent = '走進去'; enter.setAttribute('aria-label', `走進${book.name}`); cover.alt = `${book.name}的封面`; cover.onload = () => cover.classList.add('ready'); cover.src = coverOf(book); if (cover.complete && cover.naturalWidth) cover.classList.add('ready'); } else { enter.removeAttribute('href'); enter.removeAttribute('aria-label'); enter.textContent = '還沒開放'; cover.alt = ''; }
   if (remember) { try { localStorage.setItem(MEMORY, book.id); } catch { /* 不能存就算了 */ } history.replaceState(null, '', '#' + book.id); }
 }
