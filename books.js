@@ -29,7 +29,7 @@ export const SECTIONS = [
     { id: 'psalms', name: '詩篇', chapters: 150, unit: '篇', open: true, saveKey: 'psalms-journey' },
     { id: 'proverbs', name: '箴言', chapters: 31, open: true, saveKey: 'proverbs-journey' },
     { id: 'ecclesiastes', name: '傳道書', chapters: 12, open: true, saveKey: 'ecclesiastes-journey' },
-    { id: 'song-of-songs', name: '雅歌', chapters: 8 },
+    { id: 'song-of-songs', name: '雅歌', chapters: 8, open: true, saveKey: 'song-of-songs-journey' },
   ] },
   { testament: '舊約', name: '大先知書', books: [
     { id: 'isaiah', name: '以賽亞書', chapters: 66 },
