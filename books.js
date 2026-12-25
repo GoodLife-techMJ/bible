@@ -53,10 +53,10 @@ export const SECTIONS = [
     { id: 'malachi', name: '瑪拉基書', chapters: 4 },
   ] },
   { testament: '新約', name: '福音書和使徒行傳', books: [
-    { id: 'matthew', name: '馬太福音', chapters: 28 },
-    { id: 'mark', name: '馬可福音', chapters: 16 },
-    { id: 'luke', name: '路加福音', chapters: 24 },
-    { id: 'john', name: '約翰福音', chapters: 21 },
+    { id: 'matthew', name: '馬太福音', chapters: 28, open: true, saveKey: 'matthew-journey' },
+    { id: 'mark', name: '馬可福音', chapters: 16, open: true, saveKey: 'mark-journey' },
+    { id: 'luke', name: '路加福音', chapters: 24, open: true, saveKey: 'luke-journey' },
+    { id: 'john', name: '約翰福音', chapters: 21, open: true, saveKey: 'john-journey' },
     { id: 'acts', name: '使徒行傳', chapters: 28 },
   ] },
   { testament: '新約', name: '保羅書信', books: [
