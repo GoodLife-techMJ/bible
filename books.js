@@ -33,7 +33,7 @@ export const SECTIONS = [
   ] },
   { testament: '舊約', name: '大先知書', books: [
     { id: 'isaiah', name: '以賽亞書', chapters: 66, open: true, saveKey: 'isaiah-journey' },
-    { id: 'jeremiah', name: '耶利米書', chapters: 52 },
+    { id: 'jeremiah', name: '耶利米書', chapters: 52, open: true, saveKey: 'jeremiah-journey' },
     { id: 'lamentations', name: '耶利米哀歌', chapters: 5 },
     { id: 'ezekiel', name: '以西結書', chapters: 48 },
     { id: 'daniel', name: '但以理書', chapters: 12 },
