@@ -42,7 +42,7 @@ export const SECTIONS = [
     { id: 'hosea', name: '何西阿書', chapters: 14, open: true, saveKey: 'hosea-journey' },
     { id: 'joel', name: '約珥書', chapters: 3, open: true, saveKey: 'joel-journey' },
     { id: 'amos', name: '阿摩司書', chapters: 9, open: true, saveKey: 'amos-journey' },
-    { id: 'obadiah', name: '俄巴底亞書', chapters: 1 },
+    { id: 'obadiah', name: '俄巴底亞書', chapters: 1, open: true, saveKey: 'obadiah-journey' },
     { id: 'jonah', name: '約拿書', chapters: 4 },
     { id: 'micah', name: '彌迦書', chapters: 7, open: true, saveKey: 'micah-journey' },
     { id: 'nahum', name: '那鴻書', chapters: 3 },
