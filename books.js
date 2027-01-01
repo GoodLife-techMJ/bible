@@ -40,7 +40,7 @@ export const SECTIONS = [
   ] },
   { testament: '舊約', name: '小先知書', books: [
     { id: 'hosea', name: '何西阿書', chapters: 14, open: true, saveKey: 'hosea-journey' },
-    { id: 'joel', name: '約珥書', chapters: 3 },
+    { id: 'joel', name: '約珥書', chapters: 3, open: true, saveKey: 'joel-journey' },
     { id: 'amos', name: '阿摩司書', chapters: 9 },
     { id: 'obadiah', name: '俄巴底亞書', chapters: 1 },
     { id: 'jonah', name: '約拿書', chapters: 4 },
