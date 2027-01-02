@@ -46,7 +46,7 @@ export const SECTIONS = [
     { id: 'jonah', name: '約拿書', chapters: 4, open: true, saveKey: 'jonah-journey' },
     { id: 'micah', name: '彌迦書', chapters: 7, open: true, saveKey: 'micah-journey' },
     { id: 'nahum', name: '那鴻書', chapters: 3, open: true, saveKey: 'nahum-journey' },
-    { id: 'habakkuk', name: '哈巴谷書', chapters: 3 },
+    { id: 'habakkuk', name: '哈巴谷書', chapters: 3, open: true, saveKey: 'habakkuk-journey' },
     { id: 'zephaniah', name: '西番雅書', chapters: 3 },
     { id: 'haggai', name: '哈該書', chapters: 2 },
     { id: 'zechariah', name: '撒迦利亞書', chapters: 14 },
